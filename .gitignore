@@ -1,0 +1,33 @@
+# Tutorial files
+tutorial/
+
+# Virtual environment
+venv/
+muta.egg-info/
+
+# IDE settings
+.claude/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data and models (can be regenerated)
+muta/data/raw/*.csv
+muta/data/raw/*.json
+muta/data/models/*.pkl
+muta/data/models/*.json
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Logs
+*.log
